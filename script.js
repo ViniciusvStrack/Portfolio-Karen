@@ -131,7 +131,7 @@ form.addEventListener('submit', (e) => {
     const email = form.querySelector('input[type="email"]').value;
     const mensagem = form.querySelector('textarea').value;
 
-    const texto = `Olá, Karen! 👋🌸\n\nRecebi uma nova mensagem pelo seu portfólio:\n\n👤 *Nome:* ${nome}\n📧 *E-mail:* ${email}\n\n💬 *Mensagem:*\n${mensagem}\n\n—\nEnviado através do Portfólio Karen Abrantes ✨`;
+    const texto = `Oi, Karen! 🌸\n\nEssa mensagem veio pelo seu portfólio.\n\nNome: ${nome}\nE-mail: ${email}\n\nMensagem: ${mensagem}`;
     const urlWhatsApp = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(texto)}`;
 
     // Abre o WhatsApp em uma nova aba
