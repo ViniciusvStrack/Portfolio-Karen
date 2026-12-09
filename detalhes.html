@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karen Abrantes | Detalhes do Projeto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">KAREN ABRANTES</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+            <li><a href="index.html#portfolio">Portfólio</a></li>
+            <li><a href="index.html#servicos">Serviços</a></li>
+            <li><a href="index.html#contato">Contato</a></li>
+        </ul>
+        <div class="burger" id="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Página de Detalhes -->
+    <section class="detalhes" id="detalhes">
+        <div class="container">
+            <div class="detalhes-grid">
+                <div class="detalhes-imagem">
+                    <div class="imagem-principal" id="imagem-principal">
+                        <div class="placeholder-texto">
+                            <span>📷</span>
+                            <span>Foto principal do projeto</span>
+                        </div>
+                    </div>
+                    <div class="detalhes-categoria" id="categoria-badge">Projeto</div>
+                </div>
+                <div class="detalhes-conteudo">
+                    <span class="badge">Portfólio</span>
+                    <h1 id="titulo-projeto">Título do Projeto</h1>
+                    <p id="descricao-projeto">
+                        Descrição completa deste trabalho da Karen Abrantes.
+                        Aqui você confere todos os detalhes, inspirações e o processo criativo por trás deste projeto.
+                    </p>
+                    <div class="detalhes-info">
+                        <div class="info-item">
+                            <span class="rotulo">Categoria</span>
+                            <span class="valor" id="categoria-projeto">—</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="rotulo">Ano</span>
+                            <span class="valor" id="ano-projeto">—</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="rotulo">Local</span>
+                            <span class="valor" id="local-projeto">São Paulo, SP</span>
+                        </div>
+                    </div>
+                    <a href="index.html#portfolio" class="btn btn-outline">← Voltar ao portfólio</a>
+                    <a href="https://wa.me/5581996205847?text=Ol%C3%A1%2C%20Karen!%20%F0%9F%91%8B%20Gostaria%20de%20saber%20mais%20sobre%20este%20projeto%20do%20seu%20portf%C3%B3lio." target="_blank" class="btn btn-primary">Quer este projeto?</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>Feito com ❤️ para Karen Abrantes. &copy; <span id="ano"></span> Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Dados dos projetos (mesmos do index.html)
+        const projetos = [
+            {
+                id: 1,
+                titulo: 'Projeto 1',
+                descricao: 'Descrição completa do primeiro trabalho da Karen. Uma criação cheia de estilo e personalidade, desenvolvida com muito carinho e atenção aos detalhes.',
+                imagem: 'img/projetos/projeto-1/DSC09807.jpg',
+                categoria: 'Criação de Conteúdo',
+                ano: '2026',
+                local: 'São Paulo, SP'
+            },
+            {
+                id: 2,
+                titulo: 'Projeto 2',
+                descricao: 'Descrição completa do segundo trabalho da Karen. Mais um projeto que une criatividade e técnica, resultado de muita dedicação.',
+                imagem: 'img/projetos/projeto-2/IMG_4672.JPG',
+                categoria: 'Beleza & Estilo',
+                ano: '2026',
+                local: 'São Paulo, SP'
+            },
+            {
+                id: 3,
+                titulo: 'Projeto 3',
+                descricao: 'Descrição completa do terceiro trabalho da Karen. Um registro especial que captura momentos únicos e inspiradores.',
+                imagem: 'img/projetos/projeto-3/IMG_9423.PNG',
+                categoria: 'Fotografia',
+                ano: '2025',
+                local: 'São Paulo, SP'
+            },
+            {
+                id: 4,
+                titulo: 'Projeto 4',
+                descricao: 'Descrição completa do quarto trabalho da Karen. Projeto personalizado, feito sob medida para encantar e surpreender.',
+                imagem: 'img/projetos/projeto-4/IMG_1905.jpg',
+                categoria: 'Projetos Personalizados',
+                ano: '2025',
+                local: 'São Paulo, SP'
+            },
+            {
+                id: 5,
+                titulo: 'Projeto 5',
+                descricao: 'Descrição completa do quinto trabalho da Karen. Mais uma prova do talento e da visão criativa por trás de cada entrega.',
+                imagem: 'img/projetos/projeto-5/6FBA991A-49D0-4FDC-B0AB-207EB19B1549.jpg',
+                categoria: 'Criação de Conteúdo',
+                ano: '2026',
+                local: 'São Paulo, SP'
+            },
+            {
+                id: 6,
+                titulo: 'Projeto 6',
+                descricao: 'Descrição completa do sexto trabalho da Karen. Um trabalho que traduz perfeitamente a essência e o estilo da Karen Abrantes.',
+                imagem: 'img/projetos/projeto-6/IMG_5336.PNG',
+                categoria: 'Fotografia',
+                ano: '2026',
+                local: 'São Paulo, SP'
+            },
+        ];
+
+        // Pega o ID do projeto na URL
+        const params = new URLSearchParams(window.location.search);
+        const id = parseInt(params.get('id'));
+        const projeto = projetos.find(p => p.id === id);
+
+        const imagemPrincipal = document.getElementById('imagem-principal');
+
+        if (projeto) {
+            document.title = `${projeto.titulo} | Karen Abrantes`;
+            document.getElementById('titulo-projeto').textContent = projeto.titulo;
+            document.getElementById('descricao-projeto').textContent = projeto.descricao;
+            document.getElementById('categoria-projeto').textContent = projeto.categoria;
+            document.getElementById('categoria-badge').textContent = projeto.categoria;
+            document.getElementById('ano-projeto').textContent = projeto.ano;
+            document.getElementById('local-projeto').textContent = projeto.local;
+
+            // Imagem principal única
+            if (projeto.imagem) {
+                imagemPrincipal.innerHTML = `<img src="${projeto.imagem}" alt="${projeto.titulo}" loading="lazy">`;
+            }
+        } else {
+            document.getElementById('titulo-projeto').textContent = 'Projeto não encontrado';
+            document.getElementById('descricao-projeto').textContent = 'Não foi possível encontrar este projeto.';
+        }
+
+        document.getElementById('ano').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
