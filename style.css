@@ -543,42 +543,98 @@ section {
 
 .story-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 2rem;
 }
 
-.story-item {
-    padding: 2.5rem 2rem;
-    border-radius: 20px;
+.story-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
     background: var(--cor-branco);
-    text-align: center;
     box-shadow: var(--sombra);
     transition: var(--transicao);
-    border: 1px solid rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
-.story-item:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-    border-color: rgba(0, 0, 0, 0.15);
+.story-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    border-color: rgba(0, 0, 0, 0.1);
 }
 
-.story-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1.5rem;
-    display: block;
+.story-card-imagem {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #e8e8e8 0%, #d9d9d9 100%);
 }
 
-.story-item h3 {
+.story-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.6) 100%);
+    opacity: 0;
+    transition: var(--transicao);
+}
+
+.story-card:hover .story-card-overlay {
+    opacity: 1;
+}
+
+.story-card-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-family: var(--fonte-titulo);
-    font-size: 1.4rem;
-    margin-bottom: 0.75rem;
-    color: var(--cor-texto);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-branco);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    z-index: 1;
+    mix-blend-mode: difference;
+    transition: var(--transicao);
 }
 
-.story-item p {
+.story-card-conteudo {
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+.story-card-categoria {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--cor-texto-suave);
+    display: inline-block;
+    margin-bottom: 0.25rem;
+}
+
+.story-card h3 {
+    font-family: var(--fonte-titulo);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--cor-texto);
+    margin: 0;
+    line-height: 1.3;
+}
+
+.story-card p {
     color: var(--cor-texto-suave);
     font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    flex: 1;
 }
 
 /* =========================
